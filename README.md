@@ -1,16 +1,25 @@
-## Hi there 👋
+## Olá, eu sou o Eduardo 👋
 
-<!--
-**Edualm21/Edualm21** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Estagiário em **Inteligência Artificial na Semantix** e estudante de **Análise e Desenvolvimento de Sistemas na SPTech** (conclusão em jun/2027).
 
-Here are some ideas to get you started:
+No estágio, trabalho em duas frentes: **soluções com IA generativa** (processadores de documentos, RAG e chatbots em Python) e **análise de dados**. Na faculdade, construo minha base de **backend com Java e Spring Boot**.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Busco oportunidades como **Desenvolvedor Backend** (Python ou Java) ou **Engenheiro de IA**.
+
+### 🛠️ Stack
+
+**Python & IA:** Python · FastAPI · Pydantic · LangChain · OpenAI API · RAG · Chroma · Pandas · pytest
+**Java & Backend:** Java 21 · Spring Boot · Spring Data JPA · Spring Security · JWT · JUnit · Maven
+**Dados & Infra:** PostgreSQL · MySQL · SQLite · Docker · GitHub Actions · AWS · Git
+
+### 📌 Projetos em destaque
+
+| Projeto | Descrição | Stack |
+|---|---|---|
+| [**DataFlow**](https://github.com/Edualm21/DataFlow) 🚧 | API para upload, validação, conversão (CSV ↔ JSON ↔ XLSX) e consulta de arquivos, construída com Clean Architecture, SOLID e padrões de projeto. Em desenvolvimento. | Python · FastAPI · SQLite · Docker |
+| [**task-api**](https://github.com/Edualm21/task-api) | Projeto acadêmico: pipeline de CI/CD que testa a API Spring Boot e publica a imagem Docker no GHCR. | GitHub Actions · Docker · Java |
+| [**FutBrain**](https://github.com/Edualm21/FutBrain) | Primeiro projeto da faculdade: plataforma de quizzes de futebol com dashboards de desempenho. | JavaScript · Node.js · MySQL |
+
+### 📫 Contato
+
+[LinkedIn](https://www.linkedin.com/in/eduardoalmeidamendes) · edualmeida.mendes@gmail.com

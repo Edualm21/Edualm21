@@ -8,9 +8,9 @@ Busco oportunidades como **Desenvolvedor Backend** (Python ou Java) ou **Engenhe
 
 ### 🛠️ Stack
 
-**Python & IA:** Python · FastAPI · Pydantic · LangChain · OpenAI API · RAG · Chroma · Pandas · pytest
-**Java & Backend:** Java 21 · Spring Boot · Spring Data JPA · Spring Security · JWT · JUnit · Maven
-**Dados & Infra:** PostgreSQL · MySQL · SQLite · Docker · GitHub Actions · AWS · Git
+- **Python & IA:** Python · FastAPI · Pydantic · LangChain · OpenAI API · RAG · Chroma · Pandas · pytest
+- **Java & Backend:** Java 21 · Spring Boot · Spring Data JPA · Spring Security · JWT · JUnit · Maven
+- **Dados & Infra:** PostgreSQL · MySQL · SQLite · Docker · GitHub Actions · AWS · Git
 
 ### 📌 Projetos em destaque
 
